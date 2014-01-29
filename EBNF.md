@@ -1,3 +1,6 @@
+The [EBNF](http://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_Form) describes all the messages that can be sent from the server to a client.
+Rules are written in ALLCAPS, while literals are enclosed in quotation marks.
+
 <pre>
 S: "begin:",INT,SERVERMES,"end:",INT
 SERVERMES: UPDATE|DELETE|MAP|MESSAGE|ANSWER|RESULT|CHALLENGE|PLAYER|YOURID|TIME|ONLINE|ENTITIES|PLAYERS
