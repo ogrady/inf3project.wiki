@@ -1,0 +1,3 @@
+Clients communicate with the server over a [TCP](http://de.wikipedia.org/wiki/Transmission_Control_Protocol)-connection. As long as this connection persists, the client is connected and represented by a character on the playing field.
+The client can issue [commands](https://github.com/ogrady/inf3project/wiki/Commands) by sending them as plaintext through the connection.
+The answer will be objects that are serialized to an [XML](http://en.wikipedia.org/wiki/XML)-like format and sent line by line to the the client.
