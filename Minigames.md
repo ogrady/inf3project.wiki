@@ -1,0 +1,29 @@
+# Introduction
+Players are able to play certain minigames with each other. Every minigame has certain preconditions that have to be fulfilled in order to be playable. But, assuming that the specific preconditions are met, the general course goes like this:
+
+1. Player A challenges player B
+2. Player B challenges player A
+3. Both players autmatically enter a private match and have their state set to "busy"
+4. The minigame will now automatically play a number of rounds as predefined in the serverconfig
+    1. The server will wait for some time to give the players the opportunity to change their deicision for the game
+    2. Then the two current decisions of the players will be compared and points will be distributed (which is being sent to the players as a result-object)
+5. When the maximum number of rounds is reached or one of the players disconnectes, the game will end by resetting their busy-state
+
+# Staghunt
+stub
+
+## Preconditions
+Both players have to stand on the same tile that is marked as "huntable".
+## Gametable
+
+# Dragonhunt
+
+## Preconditions
+Both players have to stand on the same tile with a dragon that is not already busy.
+## Gametable
+
+# Skirmish
+stub
+## Preconditions
+Both players have to stand on the same tile.
+## Gametable
