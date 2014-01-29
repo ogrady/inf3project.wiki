@@ -10,11 +10,12 @@ Players are able to play certain minigames with each other. Those are basically 
 5. When the maximum number of rounds is reached or one of the players disconnectes, the game will end by resetting their busy-state
 
 # The games
-## Staghunt
-stub
 
+## Staghunt
 ### Preconditions
 Both players have to stand on the same tile that is marked as "huntable" and are not busy.
+### Decisions
+STAG, BUNNY
 ### Gametable
 |           | Stag | Bunny |
 | --------- |:----:| :----:|
@@ -22,18 +23,22 @@ Both players have to stand on the same tile that is marked as "huntable" and are
 | **Bunny** |   ?  |  ?    |
 
 ## Dragonhunt
-
 ### Preconditions
 Both players have to stand on the same tile with a dragon that is not already busy and are not busy themselves.
+###
+FIGHT, REST
 ### Gametable
 |           | Fight | Rest |
 | ----------|:-----:|:----:|
 | **Fight** |   ?   |  ?   |
 | **Rest**  |   ?   |  ?   |
+
 ## Skirmish
 stub
 ### Preconditions
 Both players have to stand on the same tile and are not busy.
+### Decisions
+SWORD, MAGIC, ALCHEMY
 ### Gametable
 |             | Sword | Magic | Alchemy |
 | ----------- |:-----:|:-----:|:-------:|
