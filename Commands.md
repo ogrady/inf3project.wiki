@@ -25,3 +25,12 @@ you can't move diagonally or by more than one tile at a tile. Trying to perform 
 * ask:rn:NAME - tries, to rename your character. Succeeding will result in having your character broadcasted again. Some names are blacklisted and will result in denial
 * ask:say:MESSAGE- tries, to send a message to all connected players
 * ask:bye - tries, to tear down the connection to the server gracefully. All other players will receive a text-message, telling them that you've left
+
+# GET-commands
+* get:map - returns the map the server is currently running
+* get:time - returns the current servertime in [milliseconds](http://docs.oracle.com/javase/7/docs/api/java/lang/System.html#currentTimeMillis%28%29)
+* get:online - returns the number of currently connected players
+* get:ents - returns a list of all entities on the server, including players and dragons
+* get:players - returns a list of all connected players
+* get:me - returns the information of the own player-entity
+* get:ent:ID - returns one specific entity with the given ID (player or dragon). In case of an invalid ID, "inv" will be returned
