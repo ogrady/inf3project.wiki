@@ -13,17 +13,29 @@ Players are able to play certain minigames with each other. Every minigame has c
 stub
 
 ## Preconditions
-Both players have to stand on the same tile that is marked as "huntable".
+Both players have to stand on the same tile that is marked as "huntable" and are not busy.
 ## Gametable
+|           | Stag | Bunny |
+| --------- |:----:| :----:|
+| **Stag**  |   ?  |  ?    |
+| **Bunny** |   ?  |  ?    |
 
 # Dragonhunt
 
 ## Preconditions
-Both players have to stand on the same tile with a dragon that is not already busy.
+Both players have to stand on the same tile with a dragon that is not already busy and are not busy themselves.
 ## Gametable
-
+|           | Fight | Rest |
+| ----------|:-----:|:----:|
+| **Fight** |   ?   |  ?   |
+| **Rest**  |   ?   |  ?   |
 # Skirmish
 stub
 ## Preconditions
-Both players have to stand on the same tile.
+Both players have to stand on the same tile and are not busy.
 ## Gametable
+|             | Sword | Magic | Alchemy |
+| ----------- |:-----:|:-----:|:-------:|
+| **Sword**   |   0   |   ?   |    ?    |
+| **Magic**   |   ?   |   0   |    ?    |
+| **Alchemy** |   ?   |   ?   |    0    |
