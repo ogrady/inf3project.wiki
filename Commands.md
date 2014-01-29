@@ -15,12 +15,12 @@ you can't move diagonally or by more than one tile at a tile. Trying to perform 
 
 ## Minigames
 see also: [Minigames](https://github.com/ogrady/inf3project/wiki/Minigames).
-* ask:set:dragon:DECISION - tries, to set another value for your dragonfight TODO: wikipage
-* ask:set:skirm:DECISION - tries, to set another value for your skirmish TODO: wikipage
-* ask:set:shunt:DECISION - tries, to set another value for your staghunt TODO
-* ask:chal:dragon:ID - tries, to invite the player with the given ID to a round of dragonfight
-* ask:chal:skirm:ID - tries, to invite the player with the given ID to a round of skirmish
-* ask:chal:shunt:ID - tries, to invite the player with the given ID to a round of staghunt
+* ask:set:dragon:DECISION - tries, to set another value for your [dragonfight](https://github.com/ogrady/inf3project/wiki/Minigames#wiki-dragonfight)
+* ask:set:skirm:DECISION - tries, to set another value for your [skirmish](https://github.com/ogrady/inf3project/wiki/Minigames#wiki-skirmish)
+* ask:set:shunt:DECISION - tries, to set another value for your [staghunt](https://github.com/ogrady/inf3project/wiki/Minigames#wiki-staghunt)
+* ask:chal:dragon:ID - tries, to invite the player with the given ID to a round of [dragonfight](https://github.com/ogrady/inf3project/wiki/Minigames#wiki-dragonfight)
+* ask:chal:skirm:ID - tries, to invite the player with the given ID to a round of [skirmish](https://github.com/ogrady/inf3project/wiki/Minigames#wiki-skirmish)
+* ask:chal:shunt:ID - tries, to invite the player with the given ID to a round of [staghunt](https://github.com/ogrady/inf3project/wiki/Minigames#wiki-staghunt)
 
 ## Misc
 * ask:rn:NAME - tries, to rename your character. Succeeding will result in having your character broadcasted again. Some names are blacklisted and will result in denial
