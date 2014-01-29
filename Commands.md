@@ -14,6 +14,7 @@ you can't move diagonally or by more than one tile at a tile. Trying to perform 
 * ask:mv:rgt - tries, to move your character one tile to the right
 
 ## Minigames
+see also: [Minigames](https://github.com/ogrady/inf3project/wiki/Minigames).
 * ask:set:dragon:DECISION - tries, to set another value for your dragonfight TODO: wikipage
 * ask:set:skirm:DECISION - tries, to set another value for your skirmish TODO: wikipage
 * ask:set:shunt:DECISION - tries, to set another value for your staghunt TODO
