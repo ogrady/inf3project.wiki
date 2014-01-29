@@ -1,0 +1,27 @@
+# Introduction
+Connected clients can issue certain commands by sending them to the server as plaintext.
+There are two big families of commands: 
+* the **ASK**-commands, that ask the server to do something, which can be denied. Successfully executing an ASK-command will be answered with "ok", while the server will send "no" when a command is being denied. When the server denies your command, you are probably trying to do something illegal, like walking through a wall, or trying to rename yourself to a blacklisted name.
+* the **GET**-commands, which work as simple getters for properties or entities of the server and will be executed in any case and answered with "ok".
+Besides "ok" and "no", a client can also receive "inv", in case the command was not regocnised. In that case, please check the syntax and spelling of the command. E.g. "get:asdasdasdasd" will result in "inv", as well as "aks:mv:up" (spelling error in the latter).
+
+# ASK-Commands
+## Movement
+you can't move diagonally or by more than one tile at a tile. Trying to perform an illegal movement (moving through walls etc.) will be denied. Successfull movement will result in having your updated character broadcasted to all players to update the position on their client.
+* ask:mv:up - tries, to move your character up by one tile
+* ask:mv:dwn - tries, to move your character down by one tile
+* ask:mv:lft - tries, to move your character one tile to the left
+* ask:mv:rgt - tries, to move your character one tile to the right
+
+## Minigames
+* ask:set:dragon:DECISION - tries, to set another value for your dragonfight TODO: wikipage
+* ask:set:skirm:DECISION - tries, to set another value for your skirmish TODO: wikipage
+* ask:set:shunt:DECISION - tries, to set another value for your staghunt TODO
+* ask:chal:dragon:ID - tries, to invite the player with the given ID to a round of dragonfight
+* ask:chal:skirm:ID - tries, to invite the player with the given ID to a round of skirmish
+* ask:chal:shunt:ID - tries, to invite the player with the given ID to a round of staghunt
+
+## Misc
+* ask:rn:NAME - tries, to rename your character. Succeeding will result in having your character broadcasted again. Some names are blacklisted and will result in denial
+* ask:say:MESSAGE- tries, to send a message to all connected players
+* ask:bye - tries, to tear down the connection to the server gracefully. All other players will receive a text-message, telling them that you've left
