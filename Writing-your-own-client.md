@@ -3,6 +3,8 @@ Writing your own client can be done in several steps which are then put together
 
 [[http://666kb.com/i/clev5zbae5svqhshi.png]]
 
+Here you have employed the [Model View Controller pattern](http://en.wikipedia.org/wiki/Model_View_Controller), which tries to separate representation, data and functionality. This comes in handy when you are trying to exchange your old, boring monochrome 2D [GUI](http://en.wikipedia.org/wiki/Graphical_user_interface) for, let's say, an awesome 3D with the latest shaders and whatnot, without fiddling with all layers of your project. Here our GUI is the View, our backend is the Model, and connector and parser together are the Controller.
+
 ## Connector
 Establishes a [TCP](http://de.wikipedia.org/wiki/Transmission_Control_Protocol)-connection to the server and keeps it alive until you disconnect. It is reponsible for sending messages to the server and receiving messages from it. So you will most likely end up with two streams that can be taken from the connection: one for reading, one for writing.
 While you should be able to do something like this:
@@ -62,3 +64,13 @@ class Player {
 Now, your parser should be able to browse through the message from the server and collect this data to put together one `Player` in your client. Or raise an error in case the message is malformed or information is missing. For example:
 You know, that whenever you just read "begin:player" from the message, the next thing that comes should be the string "points:", followed by an integer. This integer can be taken and used for the `Player`s attribute `points`. And so on. Every possible message should be parsed into a data-structure for furhter usage.
 When you have successfully constructed the structure, you can pass it to the backend, where it is stored.
+
+## Backend
+Okay, you have received messages from the server and made data-structures from it via the parsers. Now you should store those objects somewhere for further use. That's the job of the backend. Again, put some consideration into what possibilities you have to store and what their advantages and disadvantages are. Would you save the tiles of a map in linked list? And why not? Is it feasible to put players into an array of fixed size? When you are using a map, what will be the keys and what the values? Are you mapping names on the players? Or their IDs? Another (probably incomplete) list for starters:
+
+* arrays
+* lists
+* maps
+* (in-memory) databases
+* linked lists
+* ...
