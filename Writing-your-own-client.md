@@ -74,3 +74,21 @@ Okay, you have received messages from the server and made data-structures from i
 * (in-memory) databases
 * linked lists
 * ...
+
+So you will probably have a set of methods like:
+<pre>
+function addPlayer(Player pl) {
+  ...
+}
+
+function deletePlayer(Player pl) {
+  ...
+}
+
+function receiveMinigameChallenge(Challenge ch) {
+  ...
+}
+
+...
+</pre>
+And the list continues. Again: this is just one way to do it. You will probably come up with your own designs that has advantages in your very own client-design.
