@@ -92,3 +92,10 @@ function receiveMinigameChallenge(Challenge ch) {
 ...
 </pre>
 And the list continues. Again: this is just one way to do it. You will probably come up with your own designs that has advantages in your very own client-architecture.
+
+## GUI
+For some, this might be the most fun part. After all, this is what people will see when they look at your client. I have seen several clients with bonus features, such as scrollable and zoomable maps, minimaps, popup-chat, soundeffects, background-music, animated sprites, rendered via OpenGL, fancy screens for minigames, and the list goes on. But the most basic things your client should have is one panel to render the map and all entities on it and maybe some textfield to display the chat, plus an input-field to send text-messages and commands yourself.
+
+[[http://666kb.com/i/clewmy47kci4jbkom.png]]
+
+For rendering your stuff, you can access your backend and retrieve all entities. You just take them and render them at their current position. The backend should update their position if needed, right?
