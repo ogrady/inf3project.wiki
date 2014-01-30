@@ -1,0 +1,64 @@
+# Architecture
+Writing your own client can be done in several steps which are then put together. Of course, you can come up with your very own design, but I propose the following layers for your architecture, which should be built top down:
+
+[[http://666kb.com/i/clev5zbae5svqhshi.png]]
+
+## Connector
+Establishes a [TCP](http://de.wikipedia.org/wiki/Transmission_Control_Protocol)-connection to the server and keeps it alive until you disconnect. It is reponsible for sending messages to the server and receiving messages from it. So you will most likely end up with two streams that can be taken from the connection: one for reading, one for writing.
+While you should be able to do something like this:
+<pre>
+function send(string message) {
+  writeStream.send(message);
+  writeStream.flush();
+}
+</pre>
+Your reading stream should constantly be listening to what the server says. So you will have something like:
+<pre>
+string messageFromServer;
+while((messageFromServer = readStream.read()) != NULL) {
+  buffer.append(messageFromServer);
+}
+</pre>
+Obviously, `readStream.read()` is a [blocking](http://en.wikipedia.org/wiki/Blocking_%28computing%29) operation and will actively wait for input from the server. The whole block should therefore run in an own [thread](http://en.wikipedia.org/wiki/Thread_%28computing%29), to avoid freezing the rest of your client.
+The `buffer` should store portions of one message. You will most likely read more than once to receive one full message from the server as the the server sends messages line by line. So you need some mechanism to determine, that the message has ended. Until then, you should keep putting the messages into you buffer. This buffer can be whatever data-structure you see fit. The list covers (but is not limited to)
+
+* a string you are simply appending the new string to
+* a list / array of strings
+* a stringbuilder
+* ...
+
+When you consider the the buffer full, which means, the buffer is either actually full, as in "I can't fit any more information in there" or the message you are currently reading is complete you should pass the buffer to the parser and empty the buffer.
+<pre>
+if(messageComplete()) {
+  parser.parse(buffer);
+  buffer.empty();
+}
+</pre>
+
+## Parser
+After fully receiving a message from the connector, you have to retrieve the information from that simple plain text you just gathered. For that you should use a [parser](en.wikipedia.org/wiki/Parser) that employs the [EBNF](https://github.com/ogrady/inf3project/wiki/EBNF) of the server. A pretty straight-forward version is the [recursive descent parser](http://en.wikipedia.org/wiki/Recursive_descent). So you are basically looking at the EBNF, trying to figure out, what you can receive from the server and how it should be structured and modeling your classes / structs / maps / record after that. For example:
+The EBNF (as on the day of 2014-01-30) has one rule 
+`PLAYER: "begin:player","points:",INT, "id:",INT,"type:Player","busy:"BOOLEAN,"desc:"STRING,"x:",INT,"y:",INT,"end:player"`
+
+From just looking at this you can figure out, that there must be something called "player" (hence `begin:player`). Apparently, this player has some attributes:
+
+* a number of points
+* an id
+* a type
+* a busy-state
+* a description
+* an x value, probably the position
+* a y value, see above
+
+So you should probably have some class on your side that looks something like this:
+<pre>
+class Player {
+ int id, points, x, y;
+ string desc, type;
+ boolean busy;
+}
+</pre>
+
+Now, your parser should be able to browse through the message from the server and collect this data to put together one `Player` in your client. Or raise an error in case the message is malformed or information is missing. For example:
+You know, that whenever you just read "begin:player" from the message, the next thing that comes should be the string "points:", followed by an integer. This integer can be taken and used for the `Player`s attribute `points`. And so on. Every possible message should be parsed into a data-structure for furhter usage.
+When you have successfully constructed the structure, you can pass it to the backend, where it is stored.
