@@ -91,4 +91,4 @@ function receiveMinigameChallenge(Challenge ch) {
 
 ...
 </pre>
-And the list continues. Again: this is just one way to do it. You will probably come up with your own designs that has advantages in your very own client-design.
+And the list continues. Again: this is just one way to do it. You will probably come up with your own designs that has advantages in your very own client-architecture.
