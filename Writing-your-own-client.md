@@ -106,8 +106,8 @@ Then you would do something like:
 int tileWidth = planeWidth / mapWidthInTiles;
 int tileHeight = planeHeight / mapeHeightInTiles;
 
-for(int x = 0; x < mapWidthInTiles; x++)
-  for(int y = 0; y < mapHeightInTiles; y++)
+for(int x = 0; x \\< mapWidthInTiles; x++)
+  for(int y = 0; y \< mapHeightInTiles; y++)
     draw(map[x][y], x*tileWidth, y*tileHeight);
 </pre>
 
