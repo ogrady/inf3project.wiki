@@ -1,4 +1,3 @@
-# Introduction
 Connected clients can issue certain commands by sending them to the server as plaintext.
 There are two big families of commands: 
 * the **ASK**-commands, that ask the server to do something, which can be denied. Successfully executing an ASK-command will be answered with "ok", while the server will send "no" when a command is being denied. When the server denies your command, you are probably trying to do something illegal, like walking through a wall, or trying to rename yourself to a blacklisted name.
