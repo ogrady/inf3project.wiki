@@ -1,4 +1,3 @@
-# Introduction
 Players are able to play certain minigames with each other. Those are basically games from the branch of [game theory](http://en.wikipedia.org/wiki/Game_theory) where you can earn or lose points by competing with other players. Every minigame has certain preconditions that have to be fulfilled in order to be playable. But, assuming that the specific preconditions are met, the general course goes like this:
 
 1. Player A challenges player B
