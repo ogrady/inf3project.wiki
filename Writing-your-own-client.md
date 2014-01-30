@@ -99,3 +99,18 @@ For some, this might be the most fun part. After all, this is what people will s
 [[http://666kb.com/i/clewmy47kci4jbkom.png]]
 
 For rendering your stuff, you can access your backend and retrieve all entities. You just take them and render them at their current position. The backend should update their position if needed, right?
+
+For the map (in a 2D-representation), you should probably devide the size of your plane (the green field in the image above) into equal squares. Say, you have a 2x2 map and your field measures 100x100px.
+Then you would do something like:
+<pre>
+int tileWidth = planeWidth / mapWidthInTiles;
+int tileHeight = planeHeight / mapeHeightInTiles;
+
+for(int x = 0; x < mapWidthInTiles; x++) {
+  for(int y = 0; y < mapHeightInTiles; y++) {
+    draw(map[x][y], x*tileWidth, y*tileHeight);
+  }
+}
+</pre>
+
+Where `draw(t, x, y)` is a function to draw the upper left corner of the `Tile` t at the position (x|y).
