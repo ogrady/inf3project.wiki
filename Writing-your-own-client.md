@@ -62,7 +62,7 @@ class Player {
 </pre>
 
 Now, your parser should be able to browse through the message from the server and collect this data to put together one `Player` in your client. Or raise an error in case the message is malformed or information is missing. For example:
-You know, that whenever you just read "begin:player" from the message, the next thing that comes should be the string "points:", followed by an integer. This integer can be taken and used for the `Player`s attribute `points`. And so on. Every possible message should be parsed into a data-structure for furhter usage.
+You know, that whenever you just read "begin:player" from the message, the next thing that comes should be the string "points:", followed by an integer. This integer can be taken and used for the `Player`s attribute `points`. And so on. Every possible message should be parsed into a data-structure for further usage.
 When you have successfully constructed the structure, you can pass it to the backend, where it is stored.
 
 ## Backend
@@ -92,6 +92,7 @@ function receiveMinigameChallenge(Challenge ch) {
 ...
 </pre>
 And the list continues. Again: this is just one way to do it. You will probably come up with your own designs that has advantages in your very own client-architecture.
+It might be important to note that the backend doesn't have to store the data in itself. It can connect to a database and store it there as well. Or call a separate class "MyStorageClass" where the lists are contained. Or store the objects in a textfile. Whatever makes you happy.
 
 ## GUI
 For some, this might be the most fun part. After all, this is what people will see when they look at your client. I have seen several clients with bonus features, such as scrollable and zoomable maps, minimaps, popup-chat, soundeffects, background-music, animated sprites, rendered via OpenGL, fancy screens for minigames, and the list goes on. But the most basic things your client should have is one panel to render the map and all entities on it and maybe some textfield to display the chat, plus an input-field to send text-messages and commands yourself.
