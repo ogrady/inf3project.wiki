@@ -5,9 +5,9 @@ You will connect to the server by establishing a TCP-connection to the machine t
 Whatever a client does, the course always goes like this:
 
 <pre>
-                                     / [server declines request] -> [send "no" or "inv" to client]
+                                      / [server declines request] -> [send "no" or "inv" to client]
 [client asks to perform an action] - ♦ 
-                                     \ [server accepts request] -> [send "ok" to client] -> [broadcast changes]
+                                      \ [server accepts request] -> [send "ok" to client] -> [broadcast changes]
 </pre>
 
 So if you wanted to move your pawn one tile to the left, you would ask the server if you are allowed to by sending "ask:mv:lft". If the server determines, that you are fine to move he will move your server-sided entity and broadcast this change in position to all connected players (including yourself) so that all clients are up to date. Say you are trying to move into a wall or are not allowed to move at all because you are currently marked as "busy" (playing a minigame) the server will deny your request. Sure, you can locally move your figure around in your GUI. But this change will neither be visible to other connected players, nor will it be a valid action. So always wait for the server to confirm your request before you update your GUI.
