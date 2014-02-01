@@ -9,6 +9,7 @@ It was developed to teach students at the [Hochschule Reutlingen](http://www.reu
 * concurrent programming and threads
 * organizing, planning and executing larger programming-projects in groups (typically groups between three and five persons, using some sort of software-versioning over the course of one semester)
 * basics in game theory
+* pathfinding
 
 As the server communicates in a plain-text format, any programming-language that can establish a TCP-connection can be used to write a client. The server itself - which is included in this repository - is written in Java. It can be tweaked for your personal teaching goals and to some extend be configured via the configuration file.
 
