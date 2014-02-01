@@ -22,10 +22,13 @@ When connecting to your local server, you can always use the IP `127.0.0.1` (aka
 ## Creating new maps
 Whoever runs the server dictates the map that is being used. I recommend you to use a rather small map (20x20 tiles) as sending the map to a player is quite some work for the server because each tile has to be sent independently. But you are free to create bigger maps of any size and shape.
 For that, you just create a new [bitmap](http://en.wikipedia.org/wiki/BMP_file_format)-file and colour the pixels for different types of terrain. Every pixel will represent one tile in the map.
-Green (0x00ff00): forest
-Blue (0x0000ff): water
-Black (0x000000): wall
-White (0xffffff): walkable
+
+* Green (0x00ff00): forest
+* Blue (0x0000ff): water
+* Black (0x000000): wall
+* White (0xffffff): walkable
+
+Then use that bitmap as map as specified above (as second paramter or via an entry in the config).
 
 ## Commands from the server-console
 There are also some commands you can issue from within the server-console for very basic administration. Just type them into your prompt and hit enter.
