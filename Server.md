@@ -1,7 +1,7 @@
 The server is the central point, where all information over the current state of the game are gathered and distributed to the connected clients.
 
 ## Interacting with the server as a client
-You will connect to the server by establishing a TCP-connection to the machine the server-application is running on by using the IP and port. Once connected, you can represented by a pawn in game with the name "PlayerX", where X is an arbitrary number. You can then proceed to interact with the server by issueing the [client-commands](https://github.com/ogrady/inf3project/wiki/Commands).
+You will connect to the server by establishing a TCP-connection to the machine the server-application is running on by using the IP and port. Once connected, you are represented by a pawn in game with the name "PlayerX", where X is an arbitrary number. You can then proceed to interact with the server by issueing the [client-commands](https://github.com/ogrady/inf3project/wiki/Commands).
 Whatever a client does, the course always goes like this:
 
 <pre>
