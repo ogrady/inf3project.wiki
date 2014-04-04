@@ -25,9 +25,9 @@ UNKNOWN: "ans:unknown:",STRING
 INVALID: "ans:invalid"
 YOURID: "begin:yourid",INT,"end:yourid"
 TIME: "begin:time",LONG,"end:time"
-ONLINE: "begin:online",INT,"end:time"
+ONLINE: "begin:online",INT,"end:online"
 DECISION: DRAGON|STAGHUNT|SKIRMISH
-DRAGON: "FIGHT"|"REST"
+DRAGONFIGHT: "FIGHT"|"REST"
 STAGHUNT: "STAG"|"BUNNY"
 SKIRMISH: "SWORD"|"ALCHEMY"|"MAGIC"
 PROPERTY: "WALKABLE"|"WALL"|"FOREST"|"WATER"|"HUNTABLE"
