@@ -6,11 +6,11 @@ Rules are written in ALLCAPS, while literals are enclosed in quotation marks.
 S: "begin:",INT,SERVERMES,"end:",INT
 SERVERMES: UPDATE|DELETE|MAP|MESSAGE|ANSWER|RESULT|CHALLENGE|PLAYER|YOURID|TIME|ONLINE|ENTITIES|PLAYERS
 SERVER: "begin:server","ver:",INT,"end:server"
-RESULT: "begin:result","round:",INT,"running:",BOOLEAN,"delay:",INT,"begin:opponents:"OPPONENT,OPPONENT","end:opponents","end:result"
+RESULT: "begin:result","round:",INT,"running:",BOOLEAN,"delay:",INT,"begin:opponents",OPPONENT,OPPONENT","end:opponents","end:result"
 OPPONENT: "begin:opponent","id:"INT,"decision:",DECISION,"points:",INT,"total:",INT,"end:opponent"
 CHALLENGE: "begin:challenge","id:",INT,"type:",("DRAGON"|"STAGHUNT"|"SKIRMISH"),"accepted:",BOOLEAN,"end:challenge"
 DRAGON: "begin:dragon", "id:",INT,"type:Dragon","busy:"BOOLEAN,"desc:"STRING,"x:",INT,"y:",INT,"end:dragon"
-PLAYER: "begin:player","points:",INT, "id:",INT,"type:Player","busy:"BOOLEAN,"desc:"STRING,"x:",INT,"y:",INT,"end:player"
+PLAYER: "begin:player","id:",INT,"type:Player","busy:"BOOLEAN,"desc:"STRING,"x:",INT,"y:",INT,"points:",INT"end:player"
 PLAYERS: "begin:players",{PLAYER},"end:players"
 ENTITIES: "begin:ents",{(PLAYER|DRAGON)},"end:ents"
 MAPCELL: "begin:cell","row:",INT,"col:",INT,"begin:props",{PROPERTY},"end:props","end:cell"
