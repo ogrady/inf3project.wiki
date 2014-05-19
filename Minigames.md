@@ -12,6 +12,8 @@ Players are able to play certain minigames with each other. Those are basically 
 Note for the gametables: the rows are your decisions, the columns are the opponents decisions.
 
 ## Staghunt
+Some forests contain wild animals, namely stags and bunnies. Stags are big and wild and you won't stand a chance hunting one alone and you will probably get injured trying to do so (negative points). But the result will be more rewarding, as you gain a pleasent amount of points, when working together.
+On the other hand, hunting a bunny is far less dangerous and will get you safe points. But if both of you choose to hunt the bunny, they will see you approach and flee, so you will both go home with a grumbling tummy (no points at all).
 ### Preconditions
 Both players have to stand on the same tile that is marked as "huntable" and are not busy.
 ### Decisions
@@ -23,6 +25,7 @@ STAG, BUNNY
 | **Bunny** |   1  |   0   |
 
 ## Dragonhunt
+Two players can engage in a battle with dragons that roam around on the map. In this round-wise battle, both players can decide to either fight or rest. Uniting your strength on the dragon will grant both of you some points. But sneaky players might want to take a break, while the other player does all the work. In that case, you are refreshed and the dragon is being damaged, which will grant you the maximum in points. Your teammate will not be as effective and gain less points. He will probably despide your loafing and rest as well. In that case, none of you is getting any points.
 ### Preconditions
 Both players have to stand on the same tile with a dragon that is not already busy and are not busy themselves.
 ###
@@ -34,7 +37,7 @@ FIGHT, REST
 | **Rest**  |   5   |  0   |
 
 ## Skirmish
-stub
+Skirmish is ye good ol' hand-to-hand-fight. All players are skilled in magic, alchemy and swinging a sword. But there is no best choice in this, as every weapon can beat another weapon and be beaten alike. So it is basically rock-paper-scissors.
 ### Preconditions
 Both players have to stand on the same tile and are not busy.
 ### Decisions
