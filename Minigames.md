@@ -9,6 +9,7 @@ Players are able to play certain minigames with each other. Those are basically 
 5. When the maximum number of rounds is reached or one of the players disconnectes, the game will end by resetting their busy-state
 
 # The games
+Note for the gametables: the rows are your decisions, the columns are the opponents decisions.
 
 ## Staghunt
 ### Preconditions
@@ -18,8 +19,8 @@ STAG, BUNNY
 ### Gametable
 |           | Stag | Bunny |
 | --------- |:----:| :----:|
-| **Stag**  |   ?  |  ?    |
-| **Bunny** |   ?  |  ?    |
+| **Stag**  |   2  |  -1   |
+| **Bunny** |   1  |   0   |
 
 ## Dragonhunt
 ### Preconditions
@@ -29,8 +30,8 @@ FIGHT, REST
 ### Gametable
 |           | Fight | Rest |
 | ----------|:-----:|:----:|
-| **Fight** |   ?   |  ?   |
-| **Rest**  |   ?   |  ?   |
+| **Fight** |   2   |  1   |
+| **Rest**  |   5   |  0   |
 
 ## Skirmish
 stub
@@ -41,6 +42,6 @@ SWORD, MAGIC, ALCHEMY
 ### Gametable
 |             | Sword | Magic | Alchemy |
 | ----------- |:-----:|:-----:|:-------:|
-| **Sword**   |   0   |   ?   |    ?    |
-| **Magic**   |   ?   |   0   |    ?    |
-| **Alchemy** |   ?   |   ?   |    0    |
+| **Sword**   |   0   |   -1  |     1   |
+| **Magic**   |   1   |    0  |    -1   |
+| **Alchemy** |  -1   |    1  |     0   |
