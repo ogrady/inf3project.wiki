@@ -25,7 +25,7 @@ STAG, BUNNY
 | **Bunny** |   1  |   0   |
 
 ## Dragonhunt
-Two players can engage in a battle with dragons that roam around on the map. In this round-wise battle, both players can decide to either fight or rest. Uniting your strength on the dragon will grant both of you some points. But sneaky players might want to take a break, while the other player does all the work. In that case, you are refreshed and the dragon is being damaged, which will grant you the maximum in points. Your teammate will not be as effective and gain less points. He will probably despide your loafing and rest as well. In that case, none of you is getting any points.
+Two players can engage in a battle with dragons that roam around on the map. In this round-wise battle, both players can decide to either fight or rest. Uniting your strength on the dragon will grant both of you some points. But sneaky players might want to take a break, while the other player does all the work. In that case, you are refreshed and the dragon is being damaged, which will grant you the maximum in points. Your teammate will not be as effective and gain less points. He will probably despise your loafing and rest as well. In that case, none of you is getting any points.
 ### Preconditions
 Both players have to stand on the same tile with a dragon that is not already busy and are not busy themselves.
 ###
