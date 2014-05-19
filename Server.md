@@ -37,7 +37,7 @@ There are also some commands you can issue from within the server-console for ve
 * **kick:id:ID** - kick the client with the specified ID
 * **kick:name:NAME** - kick the client with the specified name
 * **list:player** - generate a list with all connected players
-* **list:entity** - generate a list with all entities (including players and dragons)
+* **list:entities** - generate a list with all entities (including players and dragons)
 * **list:client** - generate a list with all connected clients. This differs from `list:player` as you can rather see IP and port, instead of position and ID
 * **stop** - stops the server gracefully
 * **info:id** - displays detailed information for player with the given ID
