@@ -22,7 +22,7 @@ while((messageFromServer = readStream.read()) != NULL) {
 }
 </pre>
 Obviously, `readStream.read()` is a [blocking](http://en.wikipedia.org/wiki/Blocking_%28computing%29) operation and will actively wait for input from the server. The whole block should therefore run in an own [thread](http://en.wikipedia.org/wiki/Thread_%28computing%29), to avoid freezing the rest of your client.
-The `buffer` should store portions of one message. You will most likely read more than once to receive one full message from the server as the the server sends messages line by line. So you need some mechanism to determine, that the message has ended. Until then, you should keep putting the messages into you buffer. This buffer can be whatever data-structure you see fit. The list covers (but is not limited to)
+The `buffer` should store portions of one message. You will most likely read more than once to receive one full message from the server as the the server sends messages line by line. So you need some mechanism to determine, that the message has ended. Until then, you should keep putting the messages into your buffer. This buffer can be whatever data-structure you see fit. The list covers (but is not limited to)
 
 * a string you are simply appending the new string to
 * a list / array of strings
