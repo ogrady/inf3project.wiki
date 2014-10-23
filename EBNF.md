@@ -4,7 +4,7 @@ Rules are written in ALLCAPS, while literals are enclosed in quotation marks.
 # Rules
 <pre>
 S: "begin:",INT,SERVERMES,"end:",INT
-SERVERMES: UPDATE|DELETE|MAP|MESSAGE|ANSWER|RESULT|CHALLENGE|PLAYER|YOURID|TIME|ONLINE|ENTITIES|PLAYERS
+SERVERMES: UPDATE|DELETE|MAP|MESSAGE|ANSWER|RESULT|CHALLENGE|PLAYER|YOURID|TIME|ONLINE|ENTITIES|PLAYERS|SERVER
 SERVER: "begin:server","ver:",INT,"end:server"
 RESULT: "begin:result","round:",INT,"running:",BOOLEAN,"delay:",INT,"begin:opponents",OPPONENT,OPPONENT","end:opponents","end:result"
 OPPONENT: "begin:opponent","id:"INT,"decision:",DECISION,"points:",INT,"total:",INT,"end:opponent"
