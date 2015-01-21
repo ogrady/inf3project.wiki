@@ -34,3 +34,4 @@ see also: [Minigames](https://github.com/ogrady/inf3project/wiki/Minigames).
 * get:players - returns a list of all connected players
 * get:me - returns the information of the own player-entity
 * get:ent:ID - returns one specific entity with the given ID (player or dragon). In case of an invalid ID, "inv" will be returned
+* get:myid - returns the ID of the own player
